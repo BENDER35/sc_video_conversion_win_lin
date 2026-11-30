@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+5cc32bbef9e1fa105b307852ec039bf0b0fa1b49a19ce751c919cbcdd2f273e0  sc_video_conversion_win_lin_v1.0.0.zip
+35df46791a965358a43ae47ca25ee654bab556f97d61a7b613987e4f88d802bd  install_video_conversion.ps1
